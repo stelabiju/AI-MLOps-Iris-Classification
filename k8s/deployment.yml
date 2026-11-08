@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: iris-mlops-api
-          image: stelabiju/iris-mlops-api:a7b35cf46d67e35ab781b94acdead81abc4418a0
+          image: stelabiju/iris-mlops-api:d2cd225e9d8d31df5c84d96cad4996129a98d004
           ports:
             - containerPort: 8000
